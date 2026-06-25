@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: #0c0c0e;
+  color: #f5f5f7;
+}
+
+/* Simple custom scrollbar so the dashboard feels intentional, not default */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #c7cdf5;
+  border-radius: 999px;
+}
