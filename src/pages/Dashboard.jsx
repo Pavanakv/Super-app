@@ -9,8 +9,8 @@ const Dashboard = () => {
   const navigate = useNavigate();
 
   return (
-    <div className="min-h-screen bg-black flex justify-center py-8">
-      <div className="w-[1320px] grid grid-cols-[470px_470px_420px] grid-rows-[520px_250px] gap-6">
+    <div className="min-h-screen bg-black px-4 py-8">
+      <div className="mx-auto max-w-[1320px] grid grid-cols-1 gap-6 lg:grid-cols-[1.12fr_1.12fr_1fr] lg:grid-rows-[520px_250px]">
 
         {/* LEFT */}
         <div className="flex flex-col gap-5">
@@ -25,7 +25,7 @@ const Dashboard = () => {
         <NewsWidget />
 
         {/* TIMER */}
-        <div className="col-span-2">
+        <div className="lg:col-span-2">
           <TimerWidget />
         </div>
 
@@ -33,7 +33,7 @@ const Dashboard = () => {
         <div className="flex items-end justify-end">
           <button
             onClick={() => navigate("/movies")}
-            className="h-12 w-36 rounded-full bg-[#148A08] text-white font-semibold"
+            className="h-12 w-36 rounded-full bg-[#148A08] text-white font-semibold hover:bg-[#1aa30a] transition"
           >
             Browse
           </button>

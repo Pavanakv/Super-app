@@ -14,17 +14,23 @@ const Register = () => {
 
   return (
     <div className="min-h-screen grid lg:grid-cols-2 bg-surface">
+      {/* Left Hero */}
       <div
-        className="relative hidden lg:flex flex-col justify-end p-10 bg-cover bg-center"
+        className="relative hidden lg:block bg-cover bg-center"
         style={{
           backgroundImage: `linear-gradient(to top, rgba(0,0,0,0.85), rgba(0,0,0,0.2)), url(${heroImage})`,
         }}
       >
-        <h1 className="text-3xl font-bold text-white max-w-xs leading-snug">
-          Discover new things on Superapp
-        </h1>
+        <div className="absolute bottom-16 left-12">
+          <h1 className="max-w-[420px] text-5xl font-bold text-white leading-tight">
+            Discover new things
+            <br />
+            on Superapp
+          </h1>
+        </div>
       </div>
 
+      {/* Right Form */}
       <div className="flex items-center justify-center p-6 sm:p-12">
         <div className="w-full max-w-sm">
           <h2
@@ -33,9 +39,11 @@ const Register = () => {
           >
             Super app
           </h2>
+
           <p className="text-center text-sm text-white/50 mb-8">
             Create your new account
           </p>
+
           <RegistrationForm onSuccess={handleSuccess} />
         </div>
       </div>

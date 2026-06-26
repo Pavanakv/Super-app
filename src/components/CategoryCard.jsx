@@ -51,7 +51,7 @@ const CATEGORY_DATA = {
     bg: "from-green-500 to-emerald-400",
     ring: "ring-green-400",
     image:
-      "https://images.unsplash.com/photo-1518709268805-4e9042af2176?w=400",
+      "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=400&auto=format&fit=crop",
   },
 };
 
@@ -61,27 +61,21 @@ const CategoryCard = ({ name, selected, onToggle }) => {
   return (
     <button
       onClick={onToggle}
-      className={`relative overflow-hidden rounded-xl bg-gradient-to-br ${
+      className={`overflow-hidden rounded-2xl bg-gradient-to-br ${
         item.bg
-      } p-3 text-left shadow-lg transition duration-200 hover:scale-105 ring-2 ${
+      } p-3 text-left transition duration-200 hover:scale-105 ring-2 ${
         selected
           ? `${item.ring} ring-offset-2 ring-offset-black`
           : "ring-transparent"
       }`}
     >
-      <h3 className="text-lg font-semibold text-white">{name}</h3>
+      <h3 className="text-white text-lg font-semibold">{name}</h3>
 
       <img
         src={item.image}
         alt={name}
         className="mt-3 h-20 w-full rounded-lg object-cover"
       />
-
-      {selected && (
-        <div className="absolute top-2 right-2 flex h-6 w-6 items-center justify-center rounded-full bg-white text-green-600 font-bold">
-          ✓
-        </div>
-      )}
     </button>
   );
 };

@@ -30,6 +30,7 @@ const normalizeWeather = (raw) => ({
 // alternative; swap the base URL below if your assignment evaluator expects NewsAPI directly.
 const newsClient = axios.create({
   baseURL: "https://gnews.io/api/v4",
+  timeout: 5000,
 });
 
 const movieClient = axios.create({

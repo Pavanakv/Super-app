@@ -1,4 +1,5 @@
 import { useStore } from "../store/useStore";
+import profileImg from "../assets/profile.png";
 
 const UserProfileWidget = () => {
   const user = useStore((state) => state.user);
@@ -10,36 +11,36 @@ const UserProfileWidget = () => {
       {/* Profile Image */}
       <div className="w-[120px] h-full flex-shrink-0">
         <img
-          src={user.profilePic || "https://i.pravatar.cc/300"}
+          src={user.profilePic || profileImg}
           alt="Profile"
-          className="w-full h-full object-cover rounded-xl border-2 border-yellow-400"
+          className="w-full h-full rounded-2xl object-cover border-[3px] border-[#FFCA28]"
         />
       </div>
 
-      {/* Right Content */}
-      <div className="flex flex-col flex-1">
+      {/* Right Section */}
+      <div className="flex flex-col flex-1 justify-between">
 
         {/* User Details */}
         <div>
-          <p className="text-white text-lg">
+          <p className="text-white text-[18px] font-normal">
             {user.name || "KK Vinay"}
           </p>
 
-          <p className="text-white/90 text-base">
+          <p className="text-white text-[16px] mt-1">
             {user.email || "vinay090@gmail.com"}
           </p>
 
-          <h1 className="text-white text-5xl font-bold leading-none mt-2">
+          <h1 className="text-white text-[48px] font-bold leading-none mt-3">
             {user.username || "vinay060"}
           </h1>
         </div>
 
-        {/* Category Chips */}
-        <div className="grid grid-cols-2 gap-3 mt-6">
+        {/* Categories */}
+        <div className="grid grid-cols-2 gap-3">
           {categories.map((category) => (
             <div
               key={category}
-              className="bg-[#9F94FF] rounded-full py-2 text-center text-white text-sm font-medium"
+              className="bg-[#9F94FF] rounded-full h-9 flex items-center justify-center text-white text-sm font-medium"
             >
               {category}
             </div>

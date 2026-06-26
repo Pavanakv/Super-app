@@ -80,8 +80,17 @@ const Categories = () => {
           </div>
 
           {showWarning && !canContinue && (
-            <p className="flex items-center gap-2 text-sm text-red-500 mb-4">
-              ⚠ Minimum 3 category required
+            <p className="mb-4 flex items-center gap-2 text-sm text-red-500">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path d="M12 2L1 21h22L12 2zm1 15h-2v2h2v-2zm0-8h-2v6h2V9z" />
+              </svg>
+
+              Minimum 3 category required
             </p>
           )}
         </div>
